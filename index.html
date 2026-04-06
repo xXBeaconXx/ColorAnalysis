@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>-</title>
+    <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+<div class="container">
+    <h2>漸層計算器</h2>
+    <div class="gradient-preview" id="gradientPreview"></div>
+    <div class="input-section">
+        <div class="color-input-group">
+            <label for="cp1" class="label-text">起始顏色</label>
+            <input type="color" id="cp1" value="#3498db">
+            <input type="text" id="txt1" placeholder="Hex 或 RGB..." value="#3498db" aria-label="起始顏色文字碼">
+        </div>
+        <div class="color-input-group">
+            <label for="cp2" class="label-text">結束顏色</label>
+            <input type="color" id="cp2" value="#e74c3c">
+            <input type="text" id="txt2" placeholder="Hex 或 RGB..." value="#e74c3c" aria-label="結束顏色文字碼">
+        </div>
+        <div class="color-input-group">
+            <label for="steps" class="label-text">階層數量</label>
+            <input type="number" id="steps" value="6" min="2" max="50" step="1">
+        </div>
+    </div>
+    <div id="result"></div>
+</div>
+<div id="toast" class="toast">已複製顏色代碼！</div>
+<script src="script.js"></script>
+</body>
+</html>
